@@ -126,7 +126,5 @@ Requisitos marcados com \* estão com ID repetido no Documento de Visão. Eles a
 
 - **Especificado → Em inspeção:** corrigir os defeitos apontados na coluna *Observação* e reenviar os requisitos para revisão.
 - **Em inspeção → Aprovado:** o PO avalia os requisitos em revisão e aceita ou rejeita cada um.
-- **Aprovado → Em desenvolvimento:** os requisitos aprovados entram no planejamento da primeira sprint.
-
 
 
