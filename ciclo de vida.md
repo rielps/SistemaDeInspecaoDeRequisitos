@@ -4,7 +4,7 @@ Este documento define os estados pelos quais um requisito do **Sistema de Inspe�
 
 ## Diagrama de estados
 
-![Diagrama de estados do ciclo de vida dos requisitos](diagramas/ciclo-de-vida.png)
+![Diagrama de estados do ciclo de vida dos requisitos](diagramas/ciclo-de-vida.md)
 
 ## Descrição dos estados
 

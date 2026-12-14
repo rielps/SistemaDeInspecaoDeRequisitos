@@ -1,6 +1,6 @@
 # Estado Atual dos Requisitos
 
-Situação de cada requisito do **Sistema de Inspeção de Requisitos** de acordo com o [ciclo de vida definido](ciclo-de-vida.md). Atualizado em dezembro de 2026.
+Situação de cada requisito do **Sistema de Inspeção de Requisitos** de acordo com o [ciclo de vida definido](diagramas/ciclo-de-vida.md). Atualizado em dezembro de 2026.
 
 O projeto ainda está na fase de documentação: nenhum requisito chegou aos estados *Em implementação*, *Implementado* ou *Validado*.
 
